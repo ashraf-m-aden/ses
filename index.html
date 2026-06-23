@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secrétariat d'État chargé des Sports — République de Djibouti</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.1.0/dist/tabler-icons.min.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:Georgia,'Times New Roman',serif}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+:root{--ink:#16243A;--b:#0F3D6E;--b2:#1A5694;--g:#0C6B33;--r:#B4181B;--line:rgba(0,0,0,.10);--soft:#F6F8FB;--soft2:#EEF3F8;--muted:#5C6B7E}
+body{background:#E9EDF2;color:var(--ink);padding:24px 12px;line-height:1.5}
+.site{max-width:1000px;margin:0 auto;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff;box-shadow:0 8px 40px rgba(0,0,0,.10)}
+.hdr{background:#fff}
+.hdr-top{display:flex;align-items:center;justify-content:space-between;padding:16px 26px;flex-wrap:wrap;gap:12px}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{width:46px;height:46px;border-radius:50%;border:1px solid var(--b);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--b);font-size:11px;letter-spacing:.5px;font-family:-apple-system,sans-serif}
+.bt .ctry{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);font-family:-apple-system,sans-serif}
+.bt .nm{font-size:16px;color:var(--ink);margin-top:3px}
+.langs{display:flex;border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.lp{font-size:10px;padding:5px 11px;cursor:pointer;color:var(--muted);font-family:-apple-system,sans-serif;letter-spacing:.5px;border-right:1px solid var(--line)}
+.lp:last-child{border-right:none}
+.lp.on{background:var(--b);color:#fff}
+.triband{display:flex;height:2px}
+.tb1{flex:1;background:var(--b)}.tb2{width:14px;background:var(--r)}.tb3{flex:1;background:var(--g)}
+.nav{display:flex;padding:0 26px;border-bottom:1px solid var(--line);overflow-x:auto}
+.ni{font-size:11px;padding:13px 16px 11px;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap;flex-shrink:0;letter-spacing:.4px;font-family:-apple-system,sans-serif;text-transform:uppercase}
+.ni:hover{color:var(--b)}
+.ni.on{color:var(--b);border-bottom-color:var(--b)}
+.hero{display:grid;grid-template-columns:1fr 220px;border-bottom:1px solid var(--line)}
+.hl{padding:38px 30px 34px}
+.h-tag{font-size:9px;text-transform:uppercase;letter-spacing:2.5px;color:var(--b2);margin-bottom:14px;font-family:-apple-system,sans-serif}
+.h-title{font-size:27px;color:var(--ink);line-height:1.28;margin-bottom:14px;font-weight:400}
+.h-title em{font-style:italic;color:var(--b)}
+.h-desc{font-size:13px;color:var(--muted);line-height:1.85;max-width:380px;margin-bottom:22px}
+.hbtns{display:flex;gap:9px;flex-wrap:wrap}
+.btn{font-size:10px;padding:9px 17px;cursor:pointer;border:none;letter-spacing:.6px;font-family:-apple-system,sans-serif;text-transform:uppercase;border-radius:2px}
+.btn-b{background:var(--b);color:#fff}
+.btn-o{background:transparent;color:var(--b);border:1px solid var(--b)!important}
+.hr{border-left:1px solid var(--line);padding:24px 20px;background:var(--soft)}
+.mc-ph{height:120px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.mc-name{font-size:14px;color:var(--ink);line-height:1.35}
+.mc-role{font-size:10px;color:var(--muted);margin-top:4px;line-height:1.5;font-family:-apple-system,sans-serif}
+.mc-lnk{font-size:10px;color:var(--b);margin-top:11px;display:flex;align-items:center;gap:5px;cursor:pointer;font-family:-apple-system,sans-serif;letter-spacing:.4px;text-transform:uppercase;padding-top:11px;border-top:1px solid var(--line)}
+.body{display:grid;grid-template-columns:1fr 250px}
+.main{padding:26px 30px;display:flex;flex-direction:column;gap:30px}
+.side{padding:24px 20px;border-left:1px solid var(--line);background:var(--soft);display:flex;flex-direction:column;gap:24px}
+.sh{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:16px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+.sh-txt{font-size:13px;color:var(--ink);letter-spacing:1px;text-transform:uppercase;font-family:-apple-system,sans-serif;font-weight:600}
+.sh-more{font-size:10px;color:var(--b);cursor:pointer;font-family:-apple-system,sans-serif;letter-spacing:.4px}
+.nlead{display:flex;gap:16px;padding-bottom:18px;margin-bottom:16px;border-bottom:1px solid var(--line);cursor:pointer}
+.nlead-img{width:130px;height:88px;background:var(--soft2);flex-shrink:0;display:flex;align-items:center;justify-content:center;border:1px solid var(--line)}
+.nlead-body{flex:1}
+.nlead-cat{font-size:9px;text-transform:uppercase;letter-spacing:1.5px;color:var(--b2);margin-bottom:6px;font-family:-apple-system,sans-serif}
+.nlead-title{font-size:16px;color:var(--ink);line-height:1.4;margin-bottom:6px}
+.nlead-desc{font-size:12px;color:var(--muted);line-height:1.7;font-family:-apple-system,sans-serif}
+.nlead-date{font-size:10px;color:var(--muted);margin-top:8px;font-family:-apple-system,sans-serif;letter-spacing:.4px}
+.nrow{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);cursor:pointer;align-items:baseline}
+.nrow:last-child{border-bottom:none}
+.nrow-date{font-size:10px;color:var(--muted);width:64px;flex-shrink:0;font-family:-apple-system,sans-serif;letter-spacing:.3px;line-height:1.5}
+.nrow-body{flex:1}
+.nrow-cat{font-size:8px;text-transform:uppercase;letter-spacing:1.2px;margin-bottom:3px;font-family:-apple-system,sans-serif}
+.nrow-title{font-size:13px;color:var(--ink);line-height:1.45}
+.sg{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line)}
+.sv{padding:16px 14px;cursor:pointer;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sv:nth-child(3n){border-right:none}
+.sv:nth-child(n+4){border-bottom:none}
+.sv:hover{background:var(--soft)}
+.sv-ic{font-size:18px;color:var(--b);margin-bottom:9px}
+.sv-lbl{font-size:12px;color:var(--ink);line-height:1.4}
+.sv-sub{font-size:10px;color:var(--muted);margin-top:3px;font-family:-apple-system,sans-serif;line-height:1.4}
+.sw-title{font-size:11px;color:var(--ink);letter-spacing:1.2px;text-transform:uppercase;font-family:-apple-system,sans-serif;font-weight:600;margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--b)}
+.ar{display:flex;gap:13px;padding:9px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.ar:last-child{border-bottom:none}
+.ad{font-size:10px;color:var(--b);width:48px;flex-shrink:0;font-family:-apple-system,sans-serif;letter-spacing:.3px;font-weight:600}
+.a-title{font-size:12px;color:var(--ink);line-height:1.4}
+.a-lieu{font-size:10px;color:var(--muted);margin-top:2px;font-family:-apple-system,sans-serif}
+.sl{list-style:none}
+.sli{padding:8px 0;border-bottom:1px solid var(--line);font-size:11px;color:var(--ink);cursor:pointer;line-height:1.5;display:flex;gap:7px;align-items:baseline}
+.sli:last-child{border-bottom:none}
+.sli i{font-size:10px;color:var(--b2);flex-shrink:0}
+.sli-sub{display:block;font-size:9px;color:var(--muted);margin-top:2px;font-family:-apple-system,sans-serif;letter-spacing:.3px}
+.pg{display:none}.pg.on{display:block}
+.pw{padding:30px 32px}
+.page-eyebrow{font-size:9px;text-transform:uppercase;letter-spacing:2.5px;color:var(--b2);margin-bottom:10px;font-family:-apple-system,sans-serif}
+.page-h{font-size:23px;color:var(--ink);margin-bottom:20px;font-weight:400;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.bg2{display:grid;grid-template-columns:1fr 200px;gap:30px;align-items:start}
+.bio{font-size:13px;color:var(--muted);line-height:1.9;margin-bottom:14px}
+.qb{border-left:2px solid var(--b);padding:4px 0 4px 18px;margin:18px 0;font-size:14px;font-style:italic;color:var(--ink);line-height:1.7}
+.qb cite{display:block;margin-top:8px;font-style:normal;font-size:10px;color:var(--muted);font-family:-apple-system,sans-serif;letter-spacing:.4px}
+.bx2{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:20px;padding-top:20px;border-top:1px solid var(--line)}
+.bx-t{font-size:11px;color:var(--ink);letter-spacing:1px;text-transform:uppercase;font-family:-apple-system,sans-serif;font-weight:600;margin-bottom:11px}
+.bx-li{font-size:12px;color:var(--muted);padding:5px 0;display:flex;gap:8px;line-height:1.5;font-family:-apple-system,sans-serif;border-bottom:1px solid var(--line)}
+.bx-li:last-child{border-bottom:none}
+.bx-li i{color:var(--b2);font-size:6px;flex-shrink:0;margin-top:6px}
+.ms-ph{height:150px;background:var(--soft);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.ms-name{font-size:14px;color:var(--ink)}
+.ms-role{font-size:10px;color:var(--muted);margin-top:4px;line-height:1.5;font-family:-apple-system,sans-serif}
+.org{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+.org-t{font-size:10px;color:var(--ink);letter-spacing:1px;text-transform:uppercase;font-family:-apple-system,sans-serif;font-weight:600;margin-bottom:10px}
+.fg{border:1px solid var(--line)}
+.fc{display:flex;align-items:center;gap:16px;padding:15px 18px;cursor:pointer;text-decoration:none;border-bottom:1px solid var(--line)}
+.fc:last-child{border-bottom:none}
+.fc:hover{background:var(--soft)}
+.fc-ic{font-size:20px;flex-shrink:0;width:24px;text-align:center}
+.fc-main{flex:1}
+.fc-name{font-size:14px;color:var(--ink)}
+.fc-sub{font-size:10px;color:var(--muted);margin-top:2px;font-family:-apple-system,sans-serif;letter-spacing:.3px}
+.fc-ext{font-size:10px;color:var(--b);display:flex;align-items:center;gap:5px;font-family:-apple-system,sans-serif;letter-spacing:.4px}
+.ig{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ic{border:1px solid var(--line);cursor:pointer;background:#fff}
+.ic:hover{border-color:var(--b2)}
+.it{height:130px;display:flex;align-items:center;justify-content:center;position:relative;border-bottom:1px solid var(--line)}
+.ibadge{position:absolute;top:11px;right:11px;font-size:8px;padding:3px 9px;letter-spacing:1px;text-transform:uppercase;font-family:-apple-system,sans-serif;background:#fff;border:1px solid var(--line);color:var(--muted)}
+.ib{padding:15px 17px}
+.i-name{font-size:15px;color:var(--ink);margin-bottom:5px}
+.i-loc{font-size:10px;color:var(--muted);display:flex;align-items:center;gap:5px;font-family:-apple-system,sans-serif;letter-spacing:.3px}
+.i-more{font-size:9px;color:var(--b);margin-top:11px;display:flex;align-items:center;gap:5px;font-family:-apple-system,sans-serif;letter-spacing:.6px;text-transform:uppercase}
+.idet-hero{height:160px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line);background:var(--soft)}
+.idet-body{padding:24px 32px}
+.idet-bc{font-size:10px;color:var(--muted);margin-bottom:16px;cursor:pointer;font-family:-apple-system,sans-serif;letter-spacing:.5px;text-transform:uppercase}
+.idet-bc span{color:var(--b)}
+.idet-title{font-size:22px;color:var(--ink);margin-bottom:6px}
+.idet-loc{font-size:11px;color:var(--muted);margin-bottom:20px;display:flex;align-items:center;gap:6px;font-family:-apple-system,sans-serif;letter-spacing:.4px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.idet-grid{display:grid;grid-template-columns:1fr 200px;gap:28px}
+.idet-prose{font-size:13px;color:var(--muted);line-height:1.9;margin-bottom:16px}
+.gal{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:14px}
+.gal-ph{height:72px;display:flex;align-items:center;justify-content:center;font-size:22px;border:1px solid var(--line);background:var(--soft)}
+.sp-title{font-size:10px;color:var(--ink);letter-spacing:1.2px;text-transform:uppercase;font-family:-apple-system,sans-serif;font-weight:600;margin-bottom:11px;padding-bottom:8px;border-bottom:1px solid var(--b)}
+.sp-row{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--line);font-size:11px;font-family:-apple-system,sans-serif}
+.sp-row:last-child{border-bottom:none}
+.sp-k{color:var(--muted)}.sp-v{color:var(--ink)}
+.pl{border:1px solid var(--line)}
+.pr{padding:15px 18px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+.pr:last-child{border-bottom:none}
+.pr:hover{background:var(--soft)}
+.pr-title{font-size:13px;color:var(--ink)}
+.pr-meta{font-size:10px;color:var(--muted);margin-top:3px;font-family:-apple-system,sans-serif;letter-spacing:.4px}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.cb-h{font-size:11px;color:var(--ink);letter-spacing:1.2px;text-transform:uppercase;font-family:-apple-system,sans-serif;font-weight:600;margin-bottom:14px;padding-bottom:9px;border-bottom:1px solid var(--b)}
+.cr{display:flex;gap:11px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px;color:var(--muted);font-family:-apple-system,sans-serif;line-height:1.6}
+.cr:last-child{border-bottom:none}
+.cr i{color:var(--b);font-size:13px;flex-shrink:0}
+.ff{width:100%;border:1px solid var(--line);padding:9px 11px;font-size:12px;color:var(--ink);margin-bottom:9px;font-family:-apple-system,sans-serif;background:#fff}
+.ft{background:var(--ink);padding:30px 32px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.fch{font-size:10px;color:rgba(255,255,255,.95);letter-spacing:1.2px;text-transform:uppercase;font-family:-apple-system,sans-serif;font-weight:600;margin-bottom:13px}
+.fcp{font-size:11px;color:rgba(255,255,255,.55);line-height:1.8;margin-bottom:12px;font-family:-apple-system,sans-serif}
+.fcul{list-style:none}
+.fcul li{padding:4px 0}
+.fcul li a{font-size:11px;color:rgba(255,255,255,.55);cursor:pointer;text-decoration:none;font-family:-apple-system,sans-serif;letter-spacing:.3px}
+.fcul li a:hover{color:#fff}
+.fc-soc{display:flex;gap:8px;margin-top:10px}
+.soc-ic{width:30px;height:30px;border:1px solid rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;cursor:pointer;color:rgba(255,255,255,.6);font-size:13px}
+.soc-ic:hover{color:#fff;border-color:rgba(255,255,255,.5)}
+.fb{background:#0D1B2E;padding:13px 32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.fb span{font-size:10px;color:rgba(255,255,255,.4);font-family:-apple-system,sans-serif;letter-spacing:.4px}
+.flag-sm{display:flex;align-items:center;gap:3px}
+.fs{width:9px;height:15px}
+@media(max-width:760px){.hero,.body,.bg2,.idet-grid,.cg{grid-template-columns:1fr}.sg{grid-template-columns:1fr 1fr}.ig{grid-template-columns:1fr}.ft{grid-template-columns:1fr 1fr}.side,.hr{border-left:none;border-top:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<div class="site">
+
+<header class="hdr">
+  <div class="hdr-top">
+    <div class="brand">
+      <div class="logo sans">SES</div>
+      <div class="bt">
+        <div class="ctry" id="lctry">République de Djibouti</div>
+        <div class="nm" id="lnm">Secrétariat d'État chargé des Sports</div>
+      </div>
+    </div>
+    <div class="langs">
+      <div class="lp on" onclick="setLang('fr',this)">FR</div>
+      <div class="lp" onclick="setLang('ar',this)">عربي</div>
+      <div class="lp" onclick="setLang('en',this)">EN</div>
+    </div>
+  </div>
+  <div class="triband"><div class="tb1"></div><div class="tb2"></div><div class="tb3"></div></div>
+  <nav class="nav">
+    <div class="ni on" onclick="goPage('home',this)" id="n0">Accueil</div>
+    <div class="ni" onclick="goPage('sec',this)" id="n1">Le Secrétariat</div>
+    <div class="ni" onclick="goPage('actu',this)" id="n2">Actualités</div>
+    <div class="ni" onclick="goPage('fed',this)" id="n3">Fédérations</div>
+    <div class="ni" onclick="goPage('pub',this)" id="n4">Publications</div>
+    <div class="ni" onclick="goPage('infra',this)" id="n5">Infrastructures</div>
+    <div class="ni" onclick="goPage('contact',this)" id="n6">Contact</div>
+  </nav>
+</header>
+
+<div class="pg on" id="pg-home">
+  <div class="hero">
+    <div class="hl">
+      <div class="h-tag" id="htag">Politique sportive nationale</div>
+      <div class="h-title" id="htitle">Au service du sport djiboutien<br>et de sa <em>jeunesse</em></div>
+      <div class="h-desc" id="hdesc">Le Secrétariat d'État chargé des Sports définit et met en œuvre la politique sportive nationale, en assurant la tutelle de l'ensemble des fédérations sportives de la République.</div>
+      <div class="hbtns">
+        <button class="btn btn-b" onclick="goPage('sec',document.getElementById('n1'))" id="hb1">Mot de la Secrétaire d'État</button>
+        <button class="btn btn-o" onclick="goPage('pub',document.getElementById('n4'))" id="hb2">Textes officiels</button>
+      </div>
+    </div>
+    <div class="hr">
+      <div class="mc-ph"><i class="ti ti-user-circle" style="font-size:44px;color:var(--b);opacity:.25"></i></div>
+      <div class="mc-name">Mme Fatouma Ali Abdallah</div>
+      <div class="mc-role" id="mrole">Secrétaire d'État chargée des Sports</div>
+      <div class="mc-lnk" onclick="goPage('sec',document.getElementById('n1'))"><span id="mlnk">Lire son message</span> <i class="ti ti-arrow-right" style="font-size:11px"></i></div>
+    </div>
+  </div>
+  <div class="body">
+    <div class="main">
+      <div>
+        <div class="sh"><div class="sh-txt" id="s-news">Actualités</div><span class="sh-more" onclick="goPage('actu',document.getElementById('n2'))" id="s-more">Toutes les actualités →</span></div>
+        <div class="nlead" onclick="goPage('actu',document.getElementById('n2'))">
+          <div class="nlead-img"><i class="ti ti-building-community" style="font-size:30px;color:var(--b);opacity:.4"></i></div>
+          <div class="nlead-body">
+            <div class="nlead-cat">Partenariat international</div>
+            <div class="nlead-title">Le Secrétariat reçoit le représentant de la JICA pour un partenariat sport et jeunesse</div>
+            <div class="nlead-desc">Renforcement de la coopération nippo-djiboutienne pour la formation des cadres sportifs et le développement des infrastructures dans les régions de l'intérieur.</div>
+            <div class="nlead-date">18 juin 2025</div>
+          </div>
+        </div>
+        <div>
+          <div class="nrow"><div class="nrow-date">12 JUIN<br>2025</div><div class="nrow-body"><div class="nrow-cat" style="color:var(--g)">Infrastructure</div><div class="nrow-title">Inauguration de la piscine nationale aux normes internationales</div></div></div>
+          <div class="nrow"><div class="nrow-date">5 JUIN<br>2025</div><div class="nrow-body"><div class="nrow-cat" style="color:var(--b2)">Résultats</div><div class="nrow-title">Championnats IGAD — trois médailles pour la délégation djiboutienne</div></div></div>
+          <div class="nrow"><div class="nrow-date">28 MAI<br>2025</div><div class="nrow-body"><div class="nrow-cat" style="color:var(--r)">Développement</div><div class="nrow-title">Huit centres communautaires sportifs prévus à Djibouti-ville</div></div></div>
+        </div>
+      </div>
+      <div>
+        <div class="sh"><div class="sh-txt" id="s-svc">Services aux usagers</div></div>
+        <div class="sg">
+          <div class="sv"><div class="sv-ic"><i class="ti ti-id-badge"></i></div><div class="sv-lbl" id="sv1">Licences sportives</div><div class="sv-sub" id="sv1s">Demande et renouvellement</div></div>
+          <div class="sv"><div class="sv-ic"><i class="ti ti-school"></i></div><div class="sv-lbl" id="sv2">Bourses et formations</div><div class="sv-sub" id="sv2s">Centres internationaux</div></div>
+          <div class="sv"><div class="sv-ic"><i class="ti ti-writing"></i></div><div class="sv-lbl" id="sv3">Créer une association</div><div class="sv-sub" id="sv3s">Dossier de déclaration</div></div>
+          <div class="sv"><div class="sv-ic"><i class="ti ti-certificate"></i></div><div class="sv-lbl" id="sv4">Examens et concours</div><div class="sv-sub" id="sv4s">Calendrier officiel</div></div>
+          <div class="sv"><div class="sv-ic"><i class="ti ti-package"></i></div><div class="sv-lbl" id="sv5">Exonération douanière</div><div class="sv-sub" id="sv5s">Matériel sportif</div></div>
+          <div class="sv"><div class="sv-ic"><i class="ti ti-building-stadium"></i></div><div class="sv-lbl" id="sv6">Réservation infrastructures</div><div class="sv-sub" id="sv6s">Stades et équipements</div></div>
+        </div>
+      </div>
+    </div>
+    <aside class="side">
+      <div>
+        <div class="sw-title" id="sw-ag">Agenda sportif</div>
+        <div class="ar"><div class="ad">15 JUIL</div><div><div class="a-title">Championnat national d'athlétisme</div><div class="a-lieu">Stade du Ville</div></div></div>
+        <div class="ar"><div class="ad">3 AOÛT</div><div><div class="a-title">Djibouti Open — Dakaïto Ryu</div><div class="a-lieu">Dojo national</div></div></div>
+        <div class="ar"><div class="ad">12 SEPT</div><div><div class="a-title">Jeux de la Corne de l'Afrique</div><div class="a-lieu">Sélections en cours</div></div></div>
+      </div>
+      <div>
+        <div class="sw-title" id="sw-pub">Publications</div>
+        <ul class="sl">
+          <li class="sli"><i class="ti ti-file-text"></i><div>Rapport annuel 2024<span class="sli-sub">10 janv. 2025 · PDF</span></div></li>
+          <li class="sli"><i class="ti ti-file-text"></i><div>Lettre de politique 2025–2030<span class="sli-sub">3 mars 2025 · PDF</span></div></li>
+          <li class="sli"><i class="ti ti-file-text"></i><div>Décret d'organisation du SES<span class="sli-sub">1 juil. 2024 · PDF</span></div></li>
+        </ul>
+      </div>
+      <div>
+        <div class="sw-title" id="sw-lnk">Sites officiels</div>
+        <ul class="sl">
+          <li class="sli"><i class="ti ti-chevron-right"></i>Présidence de la République</li>
+          <li class="sli"><i class="ti ti-chevron-right"></i>Primature</li>
+          <li class="sli"><i class="ti ti-chevron-right"></i>Comité olympique national</li>
+          <li class="sli"><i class="ti ti-chevron-right"></i>Portail e-gouv Djibouti</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<div class="pg" id="pg-sec">
+  <div class="pw">
+    <div class="page-eyebrow" id="sec-eye">Le Secrétariat d'État</div>
+    <h2 class="page-h" id="sec-h">Présentation</h2>
+    <div class="bg2">
+      <div>
+        <p class="bio" id="sec-p1">Le Secrétariat d'État chargé des Sports est l'institution gouvernementale responsable de la définition et de la mise en œuvre de la politique sportive nationale. Il exerce la tutelle de l'ensemble des fédérations sportives reconnues par la République de Djibouti et veille au bon fonctionnement des infrastructures sportives nationales.</p>
+        <p class="bio" id="sec-p2">Conformément à la vision du Président de la République et aux objectifs de la Vision Djibouti 2035, le Secrétariat œuvre pour faire du sport un vecteur de développement social, de cohésion nationale et de rayonnement international.</p>
+        <div class="qb">« Le sport est un outil puissant de développement de la jeunesse et de cohésion nationale. Notre ambition est de doter chaque région de Djibouti d'infrastructures dignes de nos athlètes. »<cite>— Mme Fatouma Ali Abdallah, Secrétaire d'État chargée des Sports</cite></div>
+        <div class="bx2">
+          <div><div class="bx-t" id="bx-m">Missions</div><div class="bx-li"><i class="ti ti-circle-filled"></i>Définir la politique sportive nationale</div><div class="bx-li"><i class="ti ti-circle-filled"></i>Coordonner les fédérations</div><div class="bx-li"><i class="ti ti-circle-filled"></i>Développer les infrastructures</div><div class="bx-li"><i class="ti ti-circle-filled"></i>Former les cadres sportifs</div></div>
+          <div><div class="bx-t" id="bx-a">Attributions</div><div class="bx-li"><i class="ti ti-circle-filled"></i>Tutelle des fédérations nationales</div><div class="bx-li"><i class="ti ti-circle-filled"></i>Gestion des infrastructures</div><div class="bx-li"><i class="ti ti-circle-filled"></i>Coopération internationale</div><div class="bx-li"><i class="ti ti-circle-filled"></i>Agrément des associations</div></div>
+        </div>
+      </div>
+      <div>
+        <div class="ms-ph"><i class="ti ti-user-circle" style="font-size:48px;color:var(--b);opacity:.25"></i></div>
+        <div class="ms-name">Mme Fatouma Ali Abdallah</div>
+        <div class="ms-role">Secrétaire d'État chargée des Sports de la République de Djibouti</div>
+        <div class="org"><div class="org-t" id="org-t">Organigramme</div><div class="bx-li"><i class="ti ti-circle-filled"></i>Cabinet de la Secrétaire</div><div class="bx-li"><i class="ti ti-circle-filled"></i>Direction du sport</div><div class="bx-li"><i class="ti ti-circle-filled"></i>Direction des infrastructures</div><div class="bx-li"><i class="ti ti-circle-filled"></i>Services déconcentrés</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="pg" id="pg-actu">
+  <div class="pw">
+    <div class="page-eyebrow">Documentation</div>
+    <h2 class="page-h" id="actu-h">Actualités</h2>
+    <div class="nlead">
+      <div class="nlead-img"><i class="ti ti-building-community" style="font-size:30px;color:var(--b);opacity:.4"></i></div>
+      <div class="nlead-body"><div class="nlead-cat">Partenariat · 18 juin 2025</div><div class="nlead-title">Le Secrétariat reçoit le représentant de la JICA pour un partenariat sport et jeunesse</div><div class="nlead-desc">Renforcement de la coopération nippo-djiboutienne pour la formation des cadres sportifs et le développement des infrastructures régionales.</div></div>
+    </div>
+    <div>
+      <div class="nrow"><div class="nrow-date">12 JUIN<br>2025</div><div class="nrow-body"><div class="nrow-cat" style="color:var(--g)">Infrastructure</div><div class="nrow-title">Inauguration de la piscine nationale aux normes internationales</div></div></div>
+      <div class="nrow"><div class="nrow-date">5 JUIN<br>2025</div><div class="nrow-body"><div class="nrow-cat" style="color:var(--b2)">Résultats</div><div class="nrow-title">Championnats régionaux IGAD — Djibouti décroche trois médailles</div></div></div>
+      <div class="nrow"><div class="nrow-date">28 MAI<br>2025</div><div class="nrow-body"><div class="nrow-cat" style="color:var(--r)">Développement</div><div class="nrow-title">Huit centres communautaires sportifs prévus à Djibouti-ville</div></div></div>
+      <div class="nrow"><div class="nrow-date">15 MAI<br>2025</div><div class="nrow-body"><div class="nrow-cat" style="color:var(--b2)">Coopération</div><div class="nrow-title">Accord de coopération avec l'Égypte pour le handball et la natation</div></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="pg" id="pg-fed">
+  <div class="pw">
+    <div class="page-eyebrow">Acteurs du sport</div>
+    <h2 class="page-h" id="fed-h">Fédérations sportives nationales</h2>
+    <p class="bio" id="fed-sub" style="margin-bottom:18px">Placées sous la tutelle du Secrétariat d'État, les fédérations organisent et développent leur discipline. Chaque fédération dispose de son site officiel.</p>
+    <div class="fg">
+      <a class="fc" href="https://fdf.dj" target="_blank"><i class="ti ti-run fc-ic" style="color:var(--b)"></i><div class="fc-main"><div class="fc-name">Fédération d'athlétisme</div><div class="fc-sub">340 licenciés · World Athletics</div></div><div class="fc-ext">fdf.dj <i class="ti ti-external-link" style="font-size:10px"></i></div></a>
+      <a class="fc" href="https://fdf.dj" target="_blank"><i class="ti ti-shield fc-ic" style="color:var(--b)"></i><div class="fc-main"><div class="fc-name">Fédération de judo</div><div class="fc-sub">210 licenciés · IJF</div></div><div class="fc-ext">fdf.dj <i class="ti ti-external-link" style="font-size:10px"></i></div></a>
+      <a class="fc" href="https://fdf.dj" target="_blank"><i class="ti ti-swimming fc-ic" style="color:var(--b)"></i><div class="fc-main"><div class="fc-name">Fédération de natation</div><div class="fc-sub">180 licenciés · World Aquatics</div></div><div class="fc-ext">fdf.dj <i class="ti ti-external-link" style="font-size:10px"></i></div></a>
+      <a class="fc" href="https://fdf.dj" target="_blank"><i class="ti ti-ball-football fc-ic" style="color:var(--g)"></i><div class="fc-main"><div class="fc-name">Fédération de football</div><div class="fc-sub">560 licenciés · FIFA</div></div><div class="fc-ext">fdf.dj <i class="ti ti-external-link" style="font-size:10px"></i></div></a>
+      <a class="fc" href="https://fdf.dj" target="_blank"><i class="ti ti-star fc-ic" style="color:var(--r)"></i><div class="fc-main"><div class="fc-name">Fédération de Dakaïto Ryu</div><div class="fc-sub">Sport national · Décret présidentiel</div></div><div class="fc-ext">fdf.dj <i class="ti ti-external-link" style="font-size:10px"></i></div></a>
+      <a class="fc" href="https://fdf.dj" target="_blank"><i class="ti ti-trophy fc-ic" style="color:var(--g)"></i><div class="fc-main"><div class="fc-name">Fédération de handball</div><div class="fc-sub">120 licenciés · IHF</div></div><div class="fc-ext">fdf.dj <i class="ti ti-external-link" style="font-size:10px"></i></div></a>
+      <a class="fc" href="https://fdf.dj" target="_blank"><i class="ti ti-bike fc-ic" style="color:var(--b)"></i><div class="fc-main"><div class="fc-name">Fédération de cyclisme</div><div class="fc-sub">85 licenciés · UCI</div></div><div class="fc-ext">fdf.dj <i class="ti ti-external-link" style="font-size:10px"></i></div></a>
+      <a class="fc" href="https://fdf.dj" target="_blank"><i class="ti ti-ball-basketball fc-ic" style="color:var(--g)"></i><div class="fc-main"><div class="fc-name">Fédération de basketball</div><div class="fc-sub">140 licenciés · FIBA</div></div><div class="fc-ext">fdf.dj <i class="ti ti-external-link" style="font-size:10px"></i></div></a>
+    </div>
+    <div style="margin-top:14px;font-size:11px;color:var(--muted);font-family:-apple-system,sans-serif;letter-spacing:.3px" id="fed-more">+ 18 autres fédérations reconnues</div>
+  </div>
+</div>
+
+<div class="pg" id="pg-pub">
+  <div class="pw">
+    <div class="page-eyebrow">Documentation</div>
+    <h2 class="page-h" id="pub-h">Publications officielles</h2>
+    <div class="pl">
+      <div class="pr"><div><div class="pr-title">Rapport annuel du Secrétariat d'État 2024</div><div class="pr-meta">10 janvier 2025 · PDF · 4,2 Mo</div></div><i class="ti ti-download" style="color:var(--b);font-size:15px;cursor:pointer"></i></div>
+      <div class="pr"><div><div class="pr-title">Lettre de politique sportive nationale 2025–2030</div><div class="pr-meta">3 mars 2025 · PDF · 1,8 Mo</div></div><i class="ti ti-download" style="color:var(--b);font-size:15px;cursor:pointer"></i></div>
+      <div class="pr"><div><div class="pr-title">Décret portant organisation du Secrétariat d'État</div><div class="pr-meta">1 juillet 2024 · PDF · 0,5 Mo</div></div><i class="ti ti-download" style="color:var(--b);font-size:15px;cursor:pointer"></i></div>
+      <div class="pr"><div><div class="pr-title">Code djiboutien du sport — texte consolidé</div><div class="pr-meta">15 mai 2023 · PDF · 2,1 Mo</div></div><i class="ti ti-download" style="color:var(--b);font-size:15px;cursor:pointer"></i></div>
+      <div class="pr"><div><div class="pr-title">Rapport de présentation du budget 2025</div><div class="pr-meta">5 octobre 2024 · PDF · 1,3 Mo</div></div><i class="ti ti-download" style="color:var(--b);font-size:15px;cursor:pointer"></i></div>
+    </div>
+  </div>
+</div>
+
+<div class="pg" id="pg-infra">
+  <div id="infra-list">
+    <div class="pw">
+      <div class="page-eyebrow">Patrimoine sportif</div>
+      <h2 class="page-h" id="infra-h">Infrastructures sportives nationales</h2>
+      <div class="ig">
+        <div class="ic" onclick="showInfra('stade')"><div class="it"><i class="ti ti-building-stadium" style="font-size:40px;color:var(--b);opacity:.5"></i><span class="ibadge">Djibouti-ville</span></div><div class="ib"><div class="i-name">Stade national du Ville</div><div class="i-loc"><i class="ti ti-map-pin" style="font-size:10px"></i> 10 000 places · Pelouse naturelle</div><div class="i-more">Consulter la fiche <i class="ti ti-arrow-right" style="font-size:10px"></i></div></div></div>
+        <div class="ic" onclick="showInfra('piscine')"><div class="it"><i class="ti ti-swimming" style="font-size:40px;color:var(--b);opacity:.5"></i><span class="ibadge">Inaugurée 2024</span></div><div class="ib"><div class="i-name">Piscine nationale olympique</div><div class="i-loc"><i class="ti ti-map-pin" style="font-size:10px"></i> Bassin 50 m · Normes FINA</div><div class="i-more">Consulter la fiche <i class="ti ti-arrow-right" style="font-size:10px"></i></div></div></div>
+        <div class="ic" onclick="showInfra('dojo')"><div class="it"><i class="ti ti-shield" style="font-size:40px;color:var(--g);opacity:.5"></i><span class="ibadge">Arts martiaux</span></div><div class="ib"><div class="i-name">Dojo national</div><div class="i-loc"><i class="ti ti-map-pin" style="font-size:10px"></i> Judo, Dakaïto Ryu · 200 m²</div><div class="i-more">Consulter la fiche <i class="ti ti-arrow-right" style="font-size:10px"></i></div></div></div>
+        <div class="ic" onclick="showInfra('cdc')"><div class="it"><i class="ti ti-users" style="font-size:40px;color:var(--r);opacity:.5"></i><span class="ibadge">En construction</span></div><div class="ib"><div class="i-name">Centres communautaires</div><div class="i-loc"><i class="ti ti-map-pin" style="font-size:10px"></i> 6 régions · 19 sites</div><div class="i-more">Consulter la fiche <i class="ti ti-arrow-right" style="font-size:10px"></i></div></div></div>
+      </div>
+    </div>
+  </div>
+  <div id="infra-detail" style="display:none">
+    <div class="idet-hero" id="det-hero"></div>
+    <div class="idet-body">
+      <div class="idet-bc" onclick="backInfra()">← <span id="det-bc">Infrastructures</span> / <span id="det-bname"></span></div>
+      <div class="idet-title" id="det-title"></div>
+      <div class="idet-loc"><i class="ti ti-map-pin" style="font-size:11px;color:var(--b)"></i><span id="det-loc"></span></div>
+      <div class="idet-grid">
+        <div>
+          <div class="idet-prose" id="det-prose"></div>
+          <div class="gal"><div class="gal-ph" id="g1"></div><div class="gal-ph" id="g2"></div><div class="gal-ph" id="g3"></div></div>
+        </div>
+        <div><div class="sp-title" id="det-spT">Fiche technique</div><div id="det-specs"></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="pg" id="pg-contact">
+  <div class="pw">
+    <div class="page-eyebrow">Nous joindre</div>
+    <h2 class="page-h" id="contact-h">Contact</h2>
+    <div class="cg">
+      <div>
+        <div class="cb-h" id="c-h1">Coordonnées</div>
+        <div class="cr"><i class="ti ti-map-pin"></i><span>Plateau du Serpent, Djibouti-ville<br>République de Djibouti</span></div>
+        <div class="cr"><i class="ti ti-phone"></i><span>+253 21 35 XX XX</span></div>
+        <div class="cr"><i class="ti ti-mail"></i><span>contact@ses.gouv.dj</span></div>
+        <div class="cr"><i class="ti ti-clock"></i><span>Samedi – Mercredi : 07h30 – 14h30</span></div>
+      </div>
+      <div>
+        <div class="cb-h" id="c-h2">Envoyer un message</div>
+        <input class="ff" placeholder="Votre nom complet"><input class="ff" placeholder="Adresse e-mail"><select class="ff"><option>Objet de la demande</option><option>Renseignement général</option><option>Licence sportive</option><option>Partenariat institutionnel</option></select><textarea class="ff" style="height:56px;resize:none" placeholder="Votre message…"></textarea>
+        <button class="btn btn-b" style="width:100%;text-align:center;padding:10px" id="c-send">Envoyer le message</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="ft">
+    <div><div class="fch" id="fc-h1">Secrétariat d'État aux Sports</div><div class="fcp" id="fc-p1">Institution gouvernementale chargée de la politique sportive nationale de la République de Djibouti.</div><div class="fc-soc"><div class="soc-ic"><i class="ti ti-brand-facebook"></i></div><div class="soc-ic"><i class="ti ti-brand-twitter"></i></div><div class="soc-ic"><i class="ti ti-brand-instagram"></i></div><div class="soc-ic"><i class="ti ti-brand-youtube"></i></div></div></div>
+    <div><div class="fch" id="fc-h2">Le Secrétariat</div><ul class="fcul"><li><a>Présentation</a></li><li><a>Mot de la ministre</a></li><li><a>Missions et attributions</a></li><li><a>Organigramme</a></li></ul></div>
+    <div><div class="fch" id="fc-h3">Documentation</div><ul class="fcul"><li><a>Actualités</a></li><li><a>Publications officielles</a></li><li><a>Calendrier sportif</a></li><li><a>Médiathèque</a></li></ul></div>
+    <div><div class="fch" id="fc-h4">Liens utiles</div><ul class="fcul"><li><a>Présidence de la République</a></li><li><a>Primature</a></li><li><a>Portail e-gouv Djibouti</a></li><li><a>Comité olympique national</a></li></ul></div>
+  </div>
+  <div class="fb"><span id="fcopy">© 2025 Secrétariat d'État chargé des Sports — République de Djibouti</span><div class="flag-sm"><div class="fs" style="background:#6CACE4"></div><div class="fs" style="background:#12A84B"></div><div style="width:8px;height:8px;background:#D7191C;clip-path:polygon(50% 0%,0% 100%,100% 100%);transform:rotate(90deg);margin:0 3px"></div><div class="fs" style="background:#fff;border:1px solid rgba(255,255,255,.3)"></div></div></div>
+</footer>
+</div>
+
+<script>
+const infraDB={
+  stade:{name:'Stade national du Ville',loc:'Plateau du Serpent, Djibouti-ville',icon:'<i class="ti ti-building-stadium" style="font-size:54px;color:#0F3D6E;opacity:.45"></i>',prose:"Le Stade national du Ville est la principale infrastructure polyvalente de la République de Djibouti. Inauguré en 1979 et rénové à plusieurs reprises, il accueille les grandes compétitions nationales d'athlétisme, de football et d'autres disciplines. Sa piste d'athlétisme de 400 mètres est homologuée pour les compétitions régionales et continentales.",specs:[['Capacité','10 000 places'],['Surface','Pelouse naturelle'],['Piste','400 m homologuée'],['Éclairage','Nocturne'],['Statut','Opérationnel']],gIcons:['🏃','⚽','🎽']},
+  piscine:{name:'Piscine nationale olympique',loc:'Djibouti-ville',icon:'<i class="ti ti-swimming" style="font-size:54px;color:#0F3D6E;opacity:.45"></i>',prose:"Inaugurée en 2024, la piscine nationale constitue une avancée majeure pour la natation djiboutienne. Son bassin aux normes FINA de 50 mètres permet des entraînements et compétitions de haut niveau. Elle accueille également les clubs de plongée pour les activités touristiques aux îles Moucha et aux Sept Frères.",specs:[['Dimensions','50 × 25 m'],['Profondeur','2 m uniforme'],['Couloirs','8'],['Norme','FINA homologuée'],['Inauguration','Juin 2024'],['Statut','Opérationnel']],gIcons:['🏊','🤽','🤿']},
+  dojo:{name:'Dojo national',loc:'Djibouti-ville',icon:'<i class="ti ti-shield" style="font-size:54px;color:#0C6B33;opacity:.45"></i>',prose:"Le Dojo national est le centre d'entraînement officiel des disciplines de combat djiboutiennes. Il accueille les fédérations de judo, de Dakaïto Ryu — sport national par décret présidentiel — et d'autres arts martiaux. Les tatamis homologués IJF permettent d'organiser des compétitions officielles internationales.",specs:[['Surface','200 m²'],['Tatamis','Homologués IJF'],['Disciplines','Judo, Dakaïto Ryu'],['Vestiaires','4 salles'],['Statut','Opérationnel']],gIcons:['🥋','🥊','🎯']},
+  cdc:{name:'Centres de développement communautaires',loc:'6 régions de Djibouti',icon:'<i class="ti ti-users" style="font-size:54px;color:#B4181B;opacity:.45"></i>',prose:"Le programme CDC vise à démocratiser l'accès au sport dans toutes les régions de la République. Huit centres sont en construction à Djibouti-ville, et onze mini-CDC seront déployés dans les régions d'Ali-Sabieh, Dikhil, Tadjourah, Obock et Arta. Chaque site comprendra des terrains multisports et un encadrement professionnel.",specs:[['CDC Djibouti','8 en construction'],['Mini-CDC régions','11 prévus'],['Régions','6 / 6'],['Livraison','2026'],['Statut','En cours']],gIcons:['🏗️','🏃','🤝']}
+};
+const T={
+  fr:{ctry:'République de Djibouti',nm:"Secrétariat d'État chargé des Sports",htag:'Politique sportive nationale',htitle:'Au service du sport djiboutien<br>et de sa <em>jeunesse</em>',hdesc:"Le Secrétariat d'État chargé des Sports définit et met en œuvre la politique sportive nationale, en assurant la tutelle de l'ensemble des fédérations sportives de la République.",hb1:"Mot de la Secrétaire d'État",hb2:'Textes officiels',mlnk:'Lire son message',mrole:"Secrétaire d'État chargée des Sports",nav:['Accueil','Le Secrétariat','Actualités','Fédérations','Publications','Infrastructures','Contact'],snews:'Actualités',smore:'Toutes les actualités →',ssvc:'Services aux usagers',swag:'Agenda sportif',swpub:'Publications',swlnk:'Sites officiels',spT:'Fiche technique',detBC:'Infrastructures',c1:'Coordonnées',c2:'Envoyer un message',csend:'Envoyer le message',fch1:"Secrétariat d'État aux Sports",fch2:'Le Secrétariat',fch3:'Documentation',fch4:'Liens utiles',copy:"© 2025 Secrétariat d'État chargé des Sports — République de Djibouti"},
+  ar:{ctry:'جمهورية جيبوتي',nm:'أمانة الدولة المكلفة بالرياضة',htag:'السياسة الوطنية للرياضة',htitle:'في خدمة الرياضة الجيبوتية<br>و<em>شبابها</em>',hdesc:'تتولى أمانة الدولة المكلفة بالرياضة تحديد السياسة الوطنية للرياضة وتنفيذها، وتُشرف على جميع الاتحادات الرياضية في الجمهورية.',hb1:'كلمة أمينة الدولة',hb2:'النصوص الرسمية',mlnk:'قراءة رسالتها',mrole:'أمينة الدولة المكلفة بالرياضة',nav:['الرئيسية','الأمانة','الأخبار','الاتحادات','المنشورات','البنية التحتية','اتصل بنا'],snews:'الأخبار',smore:'جميع الأخبار ←',ssvc:'الخدمات للمستخدمين',swag:'جدول الأعمال',swpub:'المنشورات',swlnk:'المواقع الرسمية',spT:'المواصفات التقنية',detBC:'البنية التحتية',c1:'معلومات الاتصال',c2:'إرسال رسالة',csend:'إرسال الرسالة',fch1:'أمانة الدولة للرياضة',fch2:'الأمانة',fch3:'التوثيق',fch4:'روابط مفيدة',copy:'© 2025 أمانة الدولة المكلفة بالرياضة — جمهورية جيبوتي'},
+  en:{ctry:'Republic of Djibouti',nm:'State Secretariat for Sports',htag:'National Sports Policy',htitle:'Serving Djiboutian sport<br>and its <em>youth</em>',hdesc:'The State Secretariat for Sports defines and implements the national sports policy, overseeing all sports federations of the Republic of Djibouti.',hb1:"Secretary of State's message",hb2:'Official texts',mlnk:'Read her message',mrole:'Secretary of State for Sports',nav:['Home','The Secretariat','News','Federations','Publications','Infrastructure','Contact'],snews:'News',smore:'All news →',ssvc:'Public services',swag:'Sports agenda',swpub:'Publications',swlnk:'Official websites',spT:'Technical specs',detBC:'Infrastructure',c1:'Contact details',c2:'Send a message',csend:'Send message',fch1:'State Secretariat for Sports',fch2:'The Secretariat',fch3:'Documentation',fch4:'Useful links',copy:'© 2025 State Secretariat for Sports — Republic of Djibouti'}
+};
+var lang='fr';
+function setLang(l,el){
+  lang=l;
+  document.querySelectorAll('.lp').forEach(function(x){x.classList.remove('on')});
+  el.classList.add('on');
+  var t=T[l];
+  function set(id,v,html){var e=document.getElementById(id);if(e){if(html)e.innerHTML=v;else e.textContent=v;}}
+  set('lctry',t.ctry);set('lnm',t.nm);set('htag',t.htag);set('htitle',t.htitle,true);set('hdesc',t.hdesc);
+  set('hb1',t.hb1);set('hb2',t.hb2);set('mlnk',t.mlnk);set('mrole',t.mrole);
+  set('s-news',t.snews);set('s-more',t.smore);set('s-svc',t.ssvc);
+  set('sw-ag',t.swag);set('sw-pub',t.swpub);set('sw-lnk',t.swlnk);
+  set('c-h1',t.c1);set('c-h2',t.c2);set('c-send',t.csend);
+  set('fc-h1',t.fch1);set('fc-h2',t.fch2);set('fc-h3',t.fch3);set('fc-h4',t.fch4);set('fcopy',t.copy);
+  t.nav.forEach(function(n,i){set('n'+i,n)});
+  set('det-bc',t.detBC);set('det-spT',t.spT);
+  document.documentElement.dir=l==='ar'?'rtl':'ltr';
+}
+function goPage(name,el){
+  document.querySelectorAll('.pg').forEach(function(p){p.classList.remove('on')});
+  document.querySelectorAll('.ni').forEach(function(n){n.classList.remove('on')});
+  document.getElementById('pg-'+name).classList.add('on');
+  if(el)el.classList.add('on');
+  if(name==='infra')backInfra();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function showInfra(key){
+  var d=infraDB[key];
+  document.getElementById('infra-list').style.display='none';
+  document.getElementById('infra-detail').style.display='block';
+  document.getElementById('det-hero').innerHTML=d.icon;
+  document.getElementById('det-bname').textContent=d.name;
+  document.getElementById('det-title').textContent=d.name;
+  document.getElementById('det-loc').textContent=d.loc;
+  document.getElementById('det-prose').textContent=d.prose;
+  document.getElementById('det-specs').innerHTML=d.specs.map(function(s){return '<div class="sp-row"><span class="sp-k">'+s[0]+'</span><span class="sp-v">'+s[1]+'</span></div>'}).join('');
+  d.gIcons.forEach(function(ic,i){var e=document.getElementById('g'+(i+1));if(e)e.textContent=ic;});
+  document.getElementById('det-bc').textContent=T[lang].detBC;
+  document.getElementById('det-spT').textContent=T[lang].spT;
+}
+function backInfra(){
+  document.getElementById('infra-list').style.display='block';
+  document.getElementById('infra-detail').style.display='none';
+}
+</script>
+</body>
+</html>
